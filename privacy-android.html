@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little Isla (Android) — Privacy Policy</title>
+  <style>
+    body {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #171a24;
+      background: #ffffff;
+    }
+    .bar {
+      height: 4px;
+      background: linear-gradient(90deg, #f2454d, #fa8f24, #f5c729, #24bd75, #1fa8f0, #336bf5, #8f4df0);
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 1.45rem; color: #2966f0; margin-bottom: 4px; }
+    h2 { font-size: 1.05rem; color: #171a24; margin-top: 26px; border-bottom: 1px solid #dee0e8; padding-bottom: 6px; }
+    p, li { font-size: 0.92rem; color: #2b3040; }
+    .meta { font-size: 0.85rem; color: #666e80; margin-bottom: 20px; }
+    a { color: #2966f0; }
+  </style>
+</head>
+<body>
+  <div class="bar"></div>
+  <h1>Privacy Policy for Little Isla (Android / Google Play)</h1>
+  <div class="meta">Last updated: December 2026</div>
+
+  <p>Little Isla for Android is designed as a private, on-device voice and chat companion. We do not operate a backend server for conversations, user accounts, or analytics.</p>
+
+  <h2>1. Data Stored Locally on Your Device</h2>
+  <ul>
+    <li><strong>Conversations, Memories, and Summaries:</strong> Stored locally on your Android phone or tablet inside the app's private no-backup storage directory (<code>little-isla-data.json</code>) with cloud backup and device-to-device extraction disabled.</li>
+    <li><strong>Preferences &amp; Ad-Removal Status:</strong> Your selected theme, voice style, tempo, input mode, model choice, and offline entitlement cache for <em>Remove Banner Ad</em> are stored locally on your device.</li>
+    <li><strong>Deleting Your Data:</strong> You can clear chat history, delete individual memories or summaries in Settings, or uninstall the app to permanently remove all locally stored data (including downloaded AI model weights).</li>
+  </ul>
+
+  <h2>2. Speech Recognition &amp; Voice</h2>
+  <ul>
+    <li><strong>Microphone &amp; Speech Recognition:</strong> When using Voice mode, Little Isla requests microphone permission and uses Android's <code>SpeechRecognizer</code> (preferring Android 12+ On-Device Speech Recognition with offline English voice packs). Little Isla never uploads your voice audio to any developer server. Chat (typing) mode does not activate or access the microphone.</li>
+    <li><strong>Voice Output:</strong> Isla's pixel voices (<em>Crystal Bell</em>, <em>Music Box</em>, <em>Soft Synth</em>) are synthesized mathematically on-device. If you optionally switch to System TTS, speech synthesis is handled locally by Android's <code>TextToSpeech</code> engine.</li>
+  </ul>
+
+  <h2>3. On-Device AI Models &amp; Network Access</h2>
+  <ul>
+    <li><strong>Initial Model Download:</strong> On first setup (or when switching models on supported 6 GB+ RAM devices), the app downloads public Apache 2.0 open-weight GGUF model files (<code>Qwen3-4B-Instruct-2507</code> or <code>Qwen3-8B</code>) directly from Hugging Face (<code>huggingface.co</code>) over HTTPS and verifies their SHA-256 checksum on-device. No personal conversations, microphone audio, or memories are transmitted during model downloads.</li>
+    <li><strong>Offline Operation:</strong> After a model is downloaded, all AI inference runs 100% locally on your Android device via <code>llama.cpp</code> with zero external AI API calls.</li>
+  </ul>
+
+  <h2>4. Subtle Bottom Banner Ad (Google AdMob)</h2>
+  <ul>
+    <li>To offer Little Isla and all companion stages, themes, voices, and models for free on Google Play, the Android app displays a single subtle banner ad at the bottom edge of the screen powered by <strong>Google Mobile Ads SDK (AdMob)</strong>.</li>
+    <li>Little Isla enforces child-safe ad filtering by requesting <strong>Non-Personalized Ads (<code>npa=1</code>)</strong>, setting maximum ad content rating strictly to <strong>General Audiences (<code>MAX_AD_CONTENT_RATING_G</code>)</strong>, and enabling child-directed / under-age-of-consent protections (<code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code> and <code>TAG_FOR_UNDER_AGE_OF_CONSENT_TRUE</code>). Google AdMob may process basic device/network information (such as IP address, coarse location derived from IP, device model, and ad impression/click events) to deliver non-personalized child-safe banner ads and prevent fraud in accordance with <a href="https://policies.google.com/technologies/partner-sites">Google's Privacy &amp; Terms</a>.</li>
+    <li>Your conversations, microphone audio, and saved personal memories are <strong>never</strong> shared with Google AdMob or any third party.</li>
+    <li>If you purchase <strong>Remove Banner Ad</strong>, banner requests stop and the Google Mobile Ads SDK is not initialized on subsequent launches.</li>
+  </ul>
+
+  <h2>5. In-App Purchases (Remove Banner Ad)</h2>
+  <ul>
+    <li>The optional one-time <em>Remove Banner Ad</em> purchase (<code>com.hannahdo.littleisla.remove_ads</code>) and purchase restores are processed directly by Google Play Billing. Little Isla does not collect or store your payment card details or Google Account credentials.</li>
+  </ul>
+
+  <h2>6. Contact</h2>
+  <p>If you have questions about this Privacy Policy, please contact: <strong><a href="mailto:hannah.hj.do@gmail.com">hannah.hj.do@gmail.com</a></strong></p>
+</body>
+</html>
